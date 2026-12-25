@@ -1,0 +1,6 @@
+{
+  "name": "Keyledger — Software Licensing & Activation Platform",
+  "description": "Independent centralized software licensing, domain activation, HMAC-authenticated REST API, and administration console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
